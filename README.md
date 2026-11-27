@@ -26,6 +26,7 @@
 
 ---
 
+<a id="overview"></a>
 ## 📌 Overview
 
 This project focuses on designing an **ESP32-Based Smart Home Automation and IoT Control Board** using the ESP32-WROOM-32E microcontroller.
@@ -40,6 +41,7 @@ The complete schematic and PCB layout are developed using **KiCad**, with compon
 
 ---
 
+<a id="problem-statement"></a>
 ## 📌 Problem Statement
 
 Traditional home automation systems often require multiple individual modules, separate relay boards, additional wiring, and external programming interfaces.
@@ -56,6 +58,7 @@ This project aims to address these challenges by developing an integrated ESP32-
 
 ---
 
+<a id="project-objectives"></a>
 ## 🎯 Project Objectives
 
 - Design an ESP32-based smart home automation controller.
@@ -71,6 +74,7 @@ This project aims to address these challenges by developing an integrated ESP32-
 
 ---
 
+<a id="system-architecture"></a>
 ## ⚙️ System Architecture
 
 The proposed system consists of the following functional blocks:
@@ -86,6 +90,7 @@ The proposed system consists of the following functional blocks:
 
 ---
 
+<a id="tools--technologies"></a>
 ## 🛠️ Tools & Technologies
 
 - KiCad – Schematic Capture and PCB Layout
@@ -101,6 +106,7 @@ The proposed system consists of the following functional blocks:
 
 ---
 
+<a id="hardware-components"></a>
 ## 🔩 Hardware Components
 
 | Component | Purpose |
@@ -125,31 +131,39 @@ The proposed system consists of the following functional blocks:
 
 ---
 
+<a id="project-structure"></a>
 ## 📁 Project Structure
 
 ```text
 ESP32-Smart-Home-Automation-PCB/
 │
-├── .history/                         # KiCad history files
+├── .history/
 │
-├── Footprints/                       # Custom footprints and 3D models
+├── Footprints/
+│   └── Custom footprints and 3D models
 │
-├── Images/                            # Project images and screenshots
-│   ├── 3D view.png
-│   ├── 3D Bottom view.png
-│   └── block diagram.png
+├── Images/
+│   └── Project images (if stored in this folder)
 │
-├── kicad file/                        # Main KiCad project files
+├── kicad file/
 │   ├── ESP32 Smart Home Automation PCB.kicad_pro
 │   ├── ESP32 Smart Home Automation PCB.kicad_sch
 │   └── ESP32 Smart Home Automation PCB.kicad_pcb
 │
-├── README.md                          # Project documentation
-└── .gitignore                         # Git ignored files
+├── block diagram.png
+├── Schematic Diagram-1.png
+├── PCB EDITOR-1.png
+├── Top view.png
+├── Bottom view.png
+├── side view.png
+│
+├── README.md
+└── .gitignore
 ```
 
 ---
 
+<a id="circuit-design"></a>
 ## 🔌 Circuit Design
 
 The complete schematic is divided into the following functional sections:
@@ -170,6 +184,7 @@ The complete schematic is divided into the following functional sections:
 
 ---
 
+<a id="pcb-design-using-kicad"></a>
 ## 🖥️ PCB Design Using KiCad
 
 The PCB development process includes:
@@ -200,29 +215,36 @@ The PCB has passed the reported KiCad design rule checks. Physical manufacturing
 
 ---
 
-
+<a id="project-gallery"></a>
 ## 📸 Project Gallery
 
 ### 1. System Block Diagram
+
 ![System Block Diagram](block%20diagram.png)
 
 ### 2. Complete Circuit Schematic
+
 ![Circuit Schematic](Schematic%20Diagram-1.png)
 
 ### 3. PCB Layout
+
 ![PCB Layout](PCB%20EDITOR-1.png)
 
 ### 4. PCB 3D Top View
+
 ![PCB Top View](Top%20view.png)
 
 ### 5. PCB 3D Bottom View
+
 ![PCB Bottom View](Bottom%20view.png)
 
 ### 6. PCB Side View
+
 ![PCB Side View](side%20view.png)
 
 ---
 
+<a id="working-principle"></a>
 ## ⚡ Working Principle
 
 1. The USB-C power input supplies 5V to the PCB.
@@ -237,6 +259,7 @@ The PCB has passed the reported KiCad design rule checks. Physical manufacturing
 
 ---
 
+<a id="expected-features"></a>
 ## ✨ Expected Features
 
 - Four-channel relay-based appliance control.
@@ -252,6 +275,7 @@ The PCB has passed the reported KiCad design rule checks. Physical manufacturing
 
 ---
 
+<a id="applications"></a>
 ## 🏡 Applications
 
 - Residential lighting automation.
@@ -264,6 +288,7 @@ The PCB has passed the reported KiCad design rule checks. Physical manufacturing
 
 ---
 
+<a id="project-status"></a>
 ## 📊 Project Status
 
 **Current Stage: Schematic and PCB Design Completed**
@@ -285,6 +310,7 @@ The PCB has passed the reported KiCad design rule checks. Physical manufacturing
 
 ---
 
+<a id="future-scope"></a>
 ## 🔮 Future Scope
 
 - Develop ESP32 firmware for automated appliance control.
@@ -300,6 +326,7 @@ The PCB has passed the reported KiCad design rule checks. Physical manufacturing
 
 ---
 
+<a id="author--contact"></a>
 ## 👨‍💻 Author & Contact
 
 **Soumya Ranjan Dash**
@@ -308,4 +335,4 @@ Electronics & Communication Engineering
 
 Embedded Systems | VLSI | PCB Design | IoT
 
----
+⭐ If you find this project interesting, feel free to explore the repository!
