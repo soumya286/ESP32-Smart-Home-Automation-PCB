@@ -200,22 +200,26 @@ The PCB has passed the reported KiCad design rule checks. Physical manufacturing
 
 ---
 
+
 ## 📸 Project Gallery
 
 ### 1. System Block Diagram
-![Block Diagram](Images/block%20diagram.png)
+![System Block Diagram](block%20diagram.png)
 
 ### 2. Complete Circuit Schematic
-![Schematic](Images/Schematic%20Diagram-1.png)
+![Circuit Schematic](Schematic%20Diagram-1.png)
 
 ### 3. PCB Layout
-![PCB Layout](Images/PCB%20EDITOR-1.png)
+![PCB Layout](PCB%20EDITOR-1.png)
 
 ### 4. PCB 3D Top View
-![Top View](Images/Top%20view.png)
+![PCB Top View](Top%20view.png)
 
 ### 5. PCB 3D Bottom View
-![Bottom View](Images/Bottom%20view.png)
+![PCB Bottom View](Bottom%20view.png)
+
+### 6. PCB Side View
+![PCB Side View](side%20view.png)
 
 ---
 
