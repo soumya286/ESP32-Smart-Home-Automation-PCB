@@ -335,4 +335,11 @@ Electronics & Communication Engineering
 
 Embedded Systems | VLSI | PCB Design | IoT
 
+📧 **Email:** [dashsoumyaranjan58@gmail.com](mailto:dashsoumyaranjan58@gmail.com)
+
+🔗 **LinkedIn:** [Soumya Ranjan Dash](https://www.linkedin.com/in/soumya-ranjan-dash-70077a349/)
+
+---
+
 ⭐ If you find this project interesting, feel free to explore the repository!
+
